@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spark Quiz</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main id="app">
+      <section class="quiz-card screen" id="welcome-screen">
+        <div class="spark-quiz">✨SPARK QUIZ</div>
+        <h1>Ready to challenge your brain?</h1>
+        <p>Five questions. One challenge. See how much you know!</p>
+        <div id="quiz-info">
+          <span>5 questions</span>
+          <span>Instant results</span>
+        </div>
+        <button class="btn" id="start-quiz">
+          Start Quiz <span>&rarr;</span>
+        </button>
+      </section>
+      <section class="quiz-card screen hidden" id="question-screen">
+        <div class="question">
+          <div class="question-count">Question 1/5</div>
+          <div class="questions">What does CSS stand for?</div>
+          <div class="progress-section">
+            <div class="progress-label">
+              <span>Your progress</span>
+              <span>20%</span>
+            </div>
+            <progress id="progress" value="1" max="5"></progress>
+          </div>
+        </div>
+        <div class="answers">
+          <div class="options">
+            <button type="button" class="answer-option" id="option-1">
+              Cascading Score Sheet
+            </button>
+            <button type="button" class="answer-option" id="option-2">
+              Cascading Submit Score
+            </button>
+            <button type="button" class="answer-option" id="option-3">
+              Chosen Style Sheet
+            </button>
+            <button type="button" class="answer-option" id="option-4">
+              Cascading Style Sheets
+            </button>
+          </div>
+          <button type="button" class="btn" id="next-btn">Next Question</button>
+        </div>
+      </section>
+      <section class="quiz-card screen hidden" id="results-screen">
+        <div class="spark-quiz">✨SPARK QUIZ</div>
+        <div class="trophy">🏆</div>
+        <h1>Quiz Complete</h1>
+        <p>Here's how you did on your challenge.</p>
+        <div class="score-card">4/5</div>
+        <p>
+          You got <span class="final-score">4 </span> out of
+          <span class="total-questions">5 </span> questions correct!
+        </p>
+        <button type="button" class="btn" id="play-again">Play Again</button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
