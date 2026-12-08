@@ -2,6 +2,12 @@
 
 An interactive general knowledge quiz application built with vanilla JavaScript, featuring dynamic question rendering, instant answer feedback, progress tracking, and score calculation.
 
+## Live Demo
+
+[Play Spark Quiz](https://aiman-siddiqui.github.io/spark-quiz/)
+
+Hosted on GitHub Pages.
+
 ## Features
 
 - Interactive multiple-choice questions
